@@ -374,8 +374,5 @@ logger-service   10.244.x.x:80,10.244.x.x:80    15m
 
 <div align="center">
 
-**Lab 4 Completed Successfully** ✅
-
-*Kubernetes Deployment Strategies & Storage — DevOps Learning Path*
 
 </div>
